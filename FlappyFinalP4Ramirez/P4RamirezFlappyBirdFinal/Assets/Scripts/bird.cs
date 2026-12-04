@@ -27,4 +27,9 @@ public class bird : MonoBehaviour
             }
         }
     }
+
+    private void OnCollisionEnter2D ()
+    {
+        isDead = true;
+    }
 }

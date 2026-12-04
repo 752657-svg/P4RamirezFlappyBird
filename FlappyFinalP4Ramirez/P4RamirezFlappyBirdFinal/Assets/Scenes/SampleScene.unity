@@ -134,6 +134,8 @@ GameObject:
   - component: {fileID: 35695400}
   - component: {fileID: 35695399}
   - component: {fileID: 35695402}
+  - component: {fileID: 35695403}
+  - component: {fileID: 35695404}
   m_Layer: 0
   m_Name: bird
   m_TagString: Untagged
@@ -295,6 +297,40 @@ PolygonCollider2D:
       - {x: 0.555, y: -0.105}
       - {x: 0.565, y: -0.044999998}
   m_UseDelaunayMesh: 0
+--- !u!95 &35695403
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 35695398}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 9a877813da24b7446b79182f07386a43, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &35695404
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 35695398}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 325338a4d28af9c4da1f47c834167666, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  upforce: 200
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
