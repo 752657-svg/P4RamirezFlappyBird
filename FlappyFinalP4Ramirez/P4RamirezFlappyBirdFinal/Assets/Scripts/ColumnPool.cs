@@ -6,7 +6,7 @@ public class ColumnPool : MonoBehaviour
 {
 
 
-    public int collumnPoolSize = 5;
+    public int columnPoolSize = 5;
     public GameObject columnPrefab;
     public float spawnRate = 4f;
     public float columnMin = -1f;
@@ -15,6 +15,7 @@ public class ColumnPool : MonoBehaviour
     private GameObject[] columns;
     private Vector2 objectPoolPosition = new Vector2(-15f, -25f);
     private float timeSinceLastSpawned;
+    private float spawnXPosition = 10f;
     private int currentColumn = 0;
 
 
@@ -23,8 +24,8 @@ public class ColumnPool : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        columns = new GameObject [collumnPoolSize];
-        for (int i = 0; i < columnsPoolSize; i++)
+        columns = new GameObject [columnPoolSize];
+        for (int i = 0; i < columnPoolSize; i++)
         {
             columns[i] = Instantiate(columnPrefab, objectPoolPosition, Quaternion.identity);
         }
@@ -38,10 +39,10 @@ public class ColumnPool : MonoBehaviour
         if (GameControl.instance.gameOver == false && timeSinceLastSpawned >= spawnRate)
         {
             timeSinceLastSpawned = 0;
-            float spawnYPosition = Random.Range(collumnMin, columnMax);
-            columns[currentColumn].transform.position = new Vector2(spawnXPosition);
+            float spawnYPosition = Random.Range(columnMin, columnMax);
+            columns[currentColumn].transform.position = new Vector2(spawnXPosition, spawnYPosition);
             currentColumn++;
-            if (currentColumn >= columnsPoolSize)
+            if (currentColumn >= columnPoolSize)
             {
                 currentColumn = 0;
             }

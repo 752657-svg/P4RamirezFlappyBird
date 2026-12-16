@@ -30,3 +30,4 @@ public class RepeatingBackGround : MonoBehaviour
         transform.position = (Vector2)transform.position + groundOffset;
     }
  }
+
